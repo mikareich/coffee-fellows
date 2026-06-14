@@ -1,0 +1,7 @@
+const PORTAL_IP = "10.10.30.1";
+const PORTAL_DASHBOARD_ROUTE = "/";
+const PORTAL_PROTOCOL = "http:";
+
+export const PORTAL_URL = new URL(
+	`${PORTAL_PROTOCOL}//${PORTAL_IP}${PORTAL_DASHBOARD_ROUTE}`,
+);
